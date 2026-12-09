@@ -6,6 +6,9 @@ Our research focuses on the intriguing interplay among these degrees of freedom,
 
 
 **selected publications**
+
+- Rare Met. 44, 6494 (2025).
+- Phys. Chem. Chem. Phys. 27, 41 (2025)
 - *npj 2D Mater. Appl.* 8, 51 (2024).
 - *Phys. Rev. B* 109, 174115 (2024).
   

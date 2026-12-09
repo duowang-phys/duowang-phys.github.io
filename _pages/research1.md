@@ -8,6 +8,9 @@ Additionally, we conduct spin dynamic simulations to study time-dependent spin-s
 
 **selected publications**
 
+- Phys. Rev. B 114, 194427 (2026).
+- Phys. Rev. B 112, 104423 (2025).
+- Phys. Rev. B 111, 155425 (2025).
 - *npj 2D Mater. Appl.* 8, 51 (2024).
 - *Phys. Rev. B* 104, 245410 (2021).
 - *Phys. Rev. Mater.* 5, 054405 (2021).
